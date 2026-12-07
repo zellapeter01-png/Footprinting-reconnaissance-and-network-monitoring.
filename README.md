@@ -59,6 +59,6 @@ Key Learning Outcomes
 - Ethical hacking and responsible security testing.
 
 Disclaimer
+
 All practical testing is conducted within authorised environment. I respect privacy, permission requirement, and responsible cybersecurity practices.
 
-This repository documents cybersecurity learning activities. Testing and scanning should only be performed on systems and networks owned by the researcher or where explicit permission has been granted.
