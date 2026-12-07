@@ -1,4 +1,25 @@
+My Cybersecurity Portfolio.
+Welcome to my practical portfolio,where skills meets practice.
+
+About This Repository.
+This repository documents my practical skills through hands on exercise, reseasrch and lab activites.
+
 Week 2 – Footprinting and Network Reconnaissance
+
+  Topics covered.
+  Google Hacking Database[GHDB]
+  Google Dorking
+  Footprinting and Reconnaisance.
+  Identifying Publicly indexed mathematics PDF resources.
+  Network discovery and monitoring using Zenmap
+  Ethical cybersecurity practices.
+
+  Tools Explored
+  Kali Linux
+  Google Search
+  Google Hacking Database
+  Zenmap
+  Nmap
 
 Project Overview
 
@@ -30,7 +51,6 @@ Through Zenmap, I practised network scanning to examine network hosts and unders
 This practical exercise introduced me to network visibility, host discovery, port scanning, and the importance of understanding network exposure.
 
 Key Learning Outcomes
-
 - Google Hacking Database and Google Dorks.
 - Footprinting and reconnaissance techniques.
 - Security-camera exposure discovery.
@@ -39,5 +59,6 @@ Key Learning Outcomes
 - Ethical hacking and responsible security testing.
 
 Disclaimer
+All practical testing is conducted within authorised environment. I respect privacy, permission requirement, and responsible cybersecurity practices.
 
 This repository documents cybersecurity learning activities. Testing and scanning should only be performed on systems and networks owned by the researcher or where explicit permission has been granted.
